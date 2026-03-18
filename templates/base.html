@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+    <link rel="stylesheet" href="{% static 'movie_detail.css' %}">
+    <link rel="stylesheet" href="{% static 'movie_form.css' %}">
+</head>
+<body>
+
+    {% include "components/header.html" %}
+
+    <main>
+        {% block nurullo %}
+
+        {% endblock %}
+    </main>
+
+    {% include "components/footer.html" %}
+    
+    
+</body>
+</html>

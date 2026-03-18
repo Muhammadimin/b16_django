@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <a class="back-link" href="/main/">&larr; Назад к списку фильмов</a>
+
+    <title>Добавить жанр</title>
+    <link rel="stylesheet" href="{% static 'genre_form.css' %}">
+</head>
+<body>
+
+<h2>Добавить жанр</h2>
+<form method="post">
+    {% csrf_token %}
+    <!-- {{form.as_p}} -->
+    {{form.name}}
+
+    <button type="submit">Сохранить</button>
+
+</body>
+</html>
